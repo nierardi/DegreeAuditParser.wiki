@@ -1,3 +1,6 @@
-Welcome to the DegreeAuditParser wiki!
+# Welcome to the DegreeAuditParser wiki!
 
-I'll add some definitions for some things mentioned in the project at some point.
+### (Definitions)[/defintions]
+Some of the common terms you'll run into in the code, and a little bit of Degree Audit structure.
+
+### And more to come!
